@@ -1,0 +1,332 @@
+[
+  {
+    "_id": 0,
+    "brand_name": "Daraz Bangladesh",
+    "rating": 4.5,
+    "description": "Daraz is Bangladesh's largest online shopping platform offering electronics, fashion, home appliances, groceries and much more at competitive prices with fast delivery.",
+    "brand_logo": "https://i.ibb.co.com/HpKR9QbS/daraz.png",
+    "shop_link": "https://www.daraz.com.bd",
+    "category": "General",
+    "isSaleOn": true,
+    "coupons": [
+      {
+        "coupon_code": "DARAZ20",
+        "description": "Get 20% off on all electronics",
+        "expiry_date": "2025-06-30",
+        "condition": "Minimum purchase of 1000 BDT",
+        "coupon_type": "Percentage"
+      },
+      {
+        "coupon_code": "DARAZFREE",
+        "description": "Free delivery on your first order",
+        "expiry_date": "2025-05-31",
+        "condition": "Valid for new users only",
+        "coupon_type": "Free Delivery"
+      },
+      {
+        "coupon_code": "DARAZ150",
+        "description": "Flat 150 BDT off on fashion items",
+        "expiry_date": "2025-07-15",
+        "condition": "Minimum purchase of 800 BDT",
+        "coupon_type": "Flat Discount"
+      }
+    ]
+  },
+  {
+    "_id": 1,
+    "brand_name": "Chaldal",
+    "rating": 4.3,
+    "description": "Chaldal is Bangladesh's leading online grocery store delivering fresh vegetables, fruits, daily essentials and household products right to your doorstep within hours.",
+    "brand_logo": "https://i.ibb.co.com/Nd7nxsHq/Chaldal-logo.png",
+    "shop_link": "https://www.chaldal.com",
+    "category": "Grocery",
+    "isSaleOn": true,
+    "coupons": [
+      {
+        "coupon_code": "CHAL100",
+        "description": "100 BDT off on your first grocery order",
+        "expiry_date": "2025-06-01",
+        "condition": "Valid for new users only",
+        "coupon_type": "Flat Discount"
+      },
+      {
+        "coupon_code": "CHALFRESH",
+        "description": "15% off on all fresh vegetables",
+        "expiry_date": "2025-05-20",
+        "condition": "Minimum purchase of 500 BDT",
+        "coupon_type": "Percentage"
+      },
+      {
+        "coupon_code": "CHALSHIP",
+        "description": "Free delivery on orders above 600 BDT",
+        "expiry_date": "2025-08-01",
+        "condition": "Only inside Dhaka",
+        "coupon_type": "Free Delivery"
+      }
+    ]
+  },
+  {
+    "_id": 2,
+    "brand_name": "Rokomari",
+    "rating": 4.6,
+    "description": "Rokomari is Bangladesh's number one online bookstore with a vast collection of Bangla and English books, academic materials, stationery and educational resources.",
+    "brand_logo": "https://i.ibb.co.com/TxF6MbWT/Rokomari-logo-PNG.png",
+    "shop_link": "https://www.rokomari.com",
+    "category": "Books",
+    "isSaleOn": true,
+    "coupons": [
+      {
+        "coupon_code": "ROKO20",
+        "description": "20% off on all Bangla novels",
+        "expiry_date": "2025-06-15",
+        "condition": "Minimum purchase of 300 BDT",
+        "coupon_type": "Percentage"
+      },
+      {
+        "coupon_code": "ROKOSHIP",
+        "description": "Free shipping on orders above 500 BDT",
+        "expiry_date": "2025-07-30",
+        "condition": "Valid nationwide",
+        "coupon_type": "Free Delivery"
+      },
+      {
+        "coupon_code": "ROKOSTUDY",
+        "description": "Flat 50 BDT off on academic books",
+        "expiry_date": "2025-05-25",
+        "condition": "Valid for students only",
+        "coupon_type": "Flat Discount"
+      }
+    ]
+  },
+  {
+    "_id": 3,
+    "brand_name": "Shajgoj",
+    "rating": 4.2,
+    "description": "Shajgoj is Bangladesh's most popular beauty and skincare ecommerce platform offering authentic local and international cosmetics, makeup and personal care products.",
+    "brand_logo": "https://i.ibb.co.com/vxZwGnSP/shajgoj.png",
+    "shop_link": "https://www.shajgoj.com",
+    "category": "Beauty",
+    "isSaleOn": false,
+    "coupons": [
+      {
+        "coupon_code": "SHAJ15",
+        "description": "15% off on all skincare products",
+        "expiry_date": "2025-06-20",
+        "condition": "Minimum purchase of 600 BDT",
+        "coupon_type": "Percentage"
+      },
+      {
+        "coupon_code": "SHAJGLOW",
+        "description": "Flat 200 BDT off on premium makeup",
+        "expiry_date": "2025-07-10",
+        "condition": "Minimum purchase of 1500 BDT",
+        "coupon_type": "Flat Discount"
+      },
+      {
+        "coupon_code": "SHAJNEW",
+        "description": "Free gift on first beauty purchase",
+        "expiry_date": "2025-05-30",
+        "condition": "Valid for new users only",
+        "coupon_type": "Gift"
+      }
+    ]
+  },
+  {
+    "_id": 4,
+    "brand_name": "Pickaboo",
+    "rating": 4.4,
+    "description": "Pickaboo is Bangladesh's top electronics and gadgets ecommerce store offering authentic smartphones, laptops, accessories and home appliances with warranty support.",
+    "brand_logo": "https://i.ibb.co.com/nyGwQqH/Pickaboo-logo-PNG.png",
+    "shop_link": "https://www.pickaboo.com",
+    "category": "Electronics",
+    "isSaleOn": true,
+    "coupons": [
+      {
+        "coupon_code": "PICK10",
+        "description": "10% off on all smartphones",
+        "expiry_date": "2025-06-25",
+        "condition": "Minimum purchase of 5000 BDT",
+        "coupon_type": "Percentage"
+      },
+      {
+        "coupon_code": "PICKLAP",
+        "description": "Flat 500 BDT off on laptops",
+        "expiry_date": "2025-07-20",
+        "condition": "Minimum purchase of 30000 BDT",
+        "coupon_type": "Flat Discount"
+      },
+      {
+        "coupon_code": "PICKSHIP",
+        "description": "Free delivery on all accessories",
+        "expiry_date": "2025-08-15",
+        "condition": "No minimum purchase required",
+        "coupon_type": "Free Delivery"
+      }
+    ]
+  },
+  {
+    "_id": 5,
+    "brand_name": "AjkerDeal",
+    "rating": 4.0,
+    "description": "AjkerDeal is one of Bangladesh's pioneering ecommerce platforms connecting buyers and sellers with a wide range of products from fashion and electronics to home decor.",
+    "brand_logo": "https://i.ibb.co.com/vxGFLQJs/Ajker-Deal-logo-PNG.png",
+    "shop_link": "https://www.ajkerdeal.com",
+    "category": "General",
+    "isSaleOn": false,
+    "coupons": [
+      {
+        "coupon_code": "AJKER25",
+        "description": "25% off on fashion items",
+        "expiry_date": "2025-06-10",
+        "condition": "Minimum purchase of 700 BDT",
+        "coupon_type": "Percentage"
+      },
+      {
+        "coupon_code": "AJKERDEAL50",
+        "description": "Flat 50 BDT off on home decor",
+        "expiry_date": "2025-07-05",
+        "condition": "Minimum purchase of 400 BDT",
+        "coupon_type": "Flat Discount"
+      },
+      {
+        "coupon_code": "AJKERFREE",
+        "description": "Free delivery on orders above 500 BDT",
+        "expiry_date": "2025-05-28",
+        "condition": "Valid inside Dhaka only",
+        "coupon_type": "Free Delivery"
+      }
+    ]
+  },
+  {
+    "_id": 6,
+    "brand_name": "Othoba",
+    "rating": 4.1,
+    "description": "Othoba is operated by PRAN-RFL Group offering a wide range of household items, groceries, electronics and fashion products at affordable prices with reliable delivery.",
+    "brand_logo": "https://i.ibb.co.com/Z6z6GhXQ/Othoba-logo-PNG.png",
+    "shop_link": "https://www.othoba.com",
+    "category": "Household",
+    "isSaleOn": true,
+    "coupons": [
+      {
+        "coupon_code": "OTHOBA10",
+        "description": "10% off on all household items",
+        "expiry_date": "2025-06-30",
+        "condition": "Minimum purchase of 500 BDT",
+        "coupon_type": "Percentage"
+      },
+      {
+        "coupon_code": "OTHOBAPRAN",
+        "description": "Flat 100 BDT off on PRAN products",
+        "expiry_date": "2025-07-15",
+        "condition": "Minimum purchase of 600 BDT",
+        "coupon_type": "Flat Discount"
+      },
+      {
+        "coupon_code": "OTHOBANEW",
+        "description": "Free delivery for new users",
+        "expiry_date": "2025-05-31",
+        "condition": "Valid for first order only",
+        "coupon_type": "Free Delivery"
+      }
+    ]
+  },
+  {
+    "_id": 7,
+    "brand_name": "Unikart",
+    "rating": 4.3,
+    "description": "Unikart is a leading cosmetics and beauty ecommerce platform in Bangladesh offering genuine branded skincare, haircare and makeup products for men and women.",
+    "brand_logo": "https://i.ibb.co.com/BHcmdyKB/Unikart-Bangladesh-logo-PNG.png",
+    "shop_link": "https://www.unikart.com.bd",
+    "category": "Cosmetics",
+    "isSaleOn": true,
+    "coupons": [
+      {
+        "coupon_code": "UNI20",
+        "description": "20% off on all international brands",
+        "expiry_date": "2025-06-20",
+        "condition": "Minimum purchase of 1000 BDT",
+        "coupon_type": "Percentage"
+      },
+      {
+        "coupon_code": "UNIKBUY2",
+        "description": "Buy 2 get 1 free on haircare products",
+        "expiry_date": "2025-07-01",
+        "condition": "Same category products only",
+        "coupon_type": "BOGO"
+      },
+      {
+        "coupon_code": "UNIKSHIP",
+        "description": "Free same day delivery inside Dhaka",
+        "expiry_date": "2025-08-10",
+        "condition": "Minimum purchase of 800 BDT",
+        "coupon_type": "Free Delivery"
+      }
+    ]
+  },
+  {
+    "_id": 8,
+    "brand_name": "Bagdoom",
+    "rating": 3.9,
+    "description": "Bagdoom is a lifestyle ecommerce platform in Bangladesh offering trendy fashion, beauty, home decor and accessories at affordable prices with a user friendly experience.",
+    "brand_logo": "https://i.ibb.co.com/hxTC8QXC/Bagdoom-logo.png",
+    "shop_link": "https://www.bagdoom.com",
+    "category": "Fashion",
+    "isSaleOn": false,
+    "coupons": [
+      {
+        "coupon_code": "BAG15",
+        "description": "15% off on all fashion items",
+        "expiry_date": "2025-06-18",
+        "condition": "Minimum purchase of 500 BDT",
+        "coupon_type": "Percentage"
+      },
+      {
+        "coupon_code": "BAGFLAT",
+        "description": "Flat 75 BDT off on accessories",
+        "expiry_date": "2025-07-12",
+        "condition": "Minimum purchase of 300 BDT",
+        "coupon_type": "Flat Discount"
+      },
+      {
+        "coupon_code": "BAGFREE",
+        "description": "Free delivery on orders above 400 BDT",
+        "expiry_date": "2025-05-29",
+        "condition": "Valid nationwide",
+        "coupon_type": "Free Delivery"
+      }
+    ]
+  },
+  {
+    "_id": 9,
+    "brand_name": "Foodpanda BD",
+    "rating": 4.4,
+    "description": "Foodpanda is Bangladesh's leading food delivery platform connecting users with hundreds of restaurants and ghost kitchens for fast and reliable food and grocery delivery.",
+    "brand_logo": "https://i.ibb.co.com/Y4tDLBsZ/Foodpanda-Logo-wine.png",
+    "shop_link": "https://www.foodpanda.com.bd",
+    "category": "Food",
+    "isSaleOn": true,
+    "coupons": [
+      {
+        "coupon_code": "PANDA30",
+        "description": "30% off on your first food order",
+        "expiry_date": "2025-06-05",
+        "condition": "Valid for new users only",
+        "coupon_type": "Percentage"
+      },
+      {
+        "coupon_code": "PANDAFREE",
+        "description": "Free delivery on orders above 300 BDT",
+        "expiry_date": "2025-07-25",
+        "condition": "Valid inside Dhaka and Chittagong",
+        "coupon_type": "Free Delivery"
+      },
+      {
+        "coupon_code": "PANDA100",
+        "description": "Flat 100 BDT off on grocery orders",
+        "expiry_date": "2025-08-20",
+        "condition": "Minimum purchase of 600 BDT",
+        "coupon_type": "Flat Discount"
+      }
+    ]
+  }
+]
