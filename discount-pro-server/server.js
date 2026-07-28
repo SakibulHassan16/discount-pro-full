@@ -374,6 +374,55 @@ app.delete("/brands/:id", requireAdmin, async (req, res) => {
   }
 });
 
+// ===================== ROOT =====================
+
+// GET / - a tiny landing page so visiting http://localhost:5000 in a browser
+// doesn't just say "Cannot GET /". Lists the available endpoints for
+// quick reference while developing.
+app.get("/", (req, res) => {
+  res.json({
+    name: "Discount PRO API",
+    status: "running",
+    message: "Welcome! The API is live. See the endpoints below.",
+    endpoints: {
+      brands: {
+        list: "GET /brands",
+        one: "GET /brands/:id",
+        reviews: "GET /brands/:id/reviews",
+        addReview: "POST /brands/:id/reviews",
+        create: "POST /brands (admin)",
+        update: "PUT /brands/:id (admin)",
+        delete: "DELETE /brands/:id (admin)",
+        addCoupon: "POST /brands/:id/coupons (admin)",
+      },
+      coupons: {
+        click: "POST /coupons/:id/click",
+        update: "PUT /coupons/:id (admin)",
+        delete: "DELETE /coupons/:id (admin)",
+        adminList: "GET /admin/coupons (admin)",
+      },
+      users: {
+        create: "POST /users",
+        get: "GET /users/:uid",
+      },
+      favorites: {
+        list: "GET /favorites/:uid",
+        add: "POST /favorites",
+        remove: "DELETE /favorites/:uid/:brandId",
+      },
+      admin: {
+        stats: "GET /admin/stats (admin)",
+        users: "GET /admin/users (admin)",
+        block: "PATCH /admin/users/:uid/block (admin)",
+        role: "PATCH /admin/users/:uid/role (admin)",
+        deleteUser: "DELETE /admin/users/:uid (admin)",
+        reviews: "GET /admin/reviews (admin)",
+        deleteReview: "DELETE /admin/reviews/:id (admin)",
+      },
+    },
+  });
+});
+
 // ===================== USERS =====================
 
 // POST /users - create a user profile after Firebase registration
